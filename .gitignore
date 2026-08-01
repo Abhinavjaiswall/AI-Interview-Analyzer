@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Reports
+reports/
+
+# Vector DB
+vector_db/
+
+# Cache
+.pytest_cache/
+.mypy_cache/
+
+# OS Files
+Thumbs.db
+.DS_Store
