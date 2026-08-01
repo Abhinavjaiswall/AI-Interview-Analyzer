@@ -162,16 +162,17 @@ python app.py
 
 ---
 
-## 👨‍💻 Author
+# 👨‍💻 Author
 
-**Your Name**
+**Abhinav Kumar Jaiswal**
 
-Electronics & Telecommunication Engineering
-
-KIIT University
+B.Tech - Computer Science & Engineering (AI/ML)
 
 ---
 
+## ⭐ Support
+
+If you found this project useful, please consider giving it a ⭐ on GitHub.
 ## ⭐ Support
 
 If you like this project, please give it a ⭐ on GitHub.
